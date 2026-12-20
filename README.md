@@ -30,6 +30,7 @@ For more information on MCP and how to build your own MCP servers using LLMs, ch
 - [merill/lokka/tree/HEAD/src/mcp](https://github.com/merill/lokka/tree/HEAD/src/mcp) - Lokka is an MCP server for querying and managing your Azure and Microsoft 365 tenants using the Microsoft Azure/Graph APIs.
 - [okooo5km/memory-mcp-server](https://github.com/okooo5km/memory-mcp-server) - Provides a persistent knowledge graph system for maintaining structured memory across conversations, enabling creation, querying, and management of entities and relationships through specialized graph operation tools. This is a Swift implementation of the official [TypeScript Memory MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [spences10/mcp-memory-libsql](https://github.com/spences10/mcp-memory-libsql) - A high-performance, persistent memory system for the Model Context Protocol (MCP) powered by libSQL. This server provides vector search capabilities and efficient knowledge storage using libSQL as the backing store.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Graph Database Integrations
 
